@@ -23,7 +23,7 @@ for (const key in user) {
 // 3. array with for loop and a break
 const systemLogs = ["INFO", "INFO", "WARNING", "ERROR", "INFO"];
 
-for (i in systemLogs) {
+for (let i = 0; i < systemLogs.length; i++) {
   if (systemLogs[i] === "ERROR") {
     console.log(`${i}`);
     break;
